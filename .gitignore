@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.turbo/
+*.env
+.env.local
+.env.*.local
+coverage/
+.DS_Store
+*.log
+npm-debug.log*
+.next/
+.cache/
+prisma/migrations/
+.claude/

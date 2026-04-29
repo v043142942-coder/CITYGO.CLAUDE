@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #e85d04;
+  --primary-dark: #c44e03;
+  --background: #f8f8f8;
+  --foreground: #1a1a1a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
